@@ -21,10 +21,10 @@ mesa=f'''<p>La <strong>granalladora de mesa rotativa</strong> (o de plato girato
 <tr><td>DIS 1-6 1X5,5</td><td>660 mm</td><td>400 mm</td><td>100 kg</td><td>1 turbina T2 de 5,5 HP</td></tr>
 <tr><td>DIS 1-6 1X7,5</td><td>660 mm</td><td>400 mm</td><td>100 kg</td><td>1 turbina T3 de 7,5 HP</td></tr>
 <tr><td>DIS 1-10 1X10</td><td>1.000 mm</td><td>500 mm</td><td>500 kg</td><td>1 turbina T3 de 10 HP</td></tr>
-<tr><td>DIS 1-16 1X20</td><td>1.600 mm</td><td>500 mm</td><td>600 kg</td><td>1 turbina de 20 HP</td></tr>
+<tr><td>DIS 1-16 1X20</td><td>1.600 mm</td><td>500 mm</td><td>600 kg</td><td>1 turbina T4 de 20 HP</td></tr>
 <tr><td>DIS 1-20 3X15</td><td>2.000 mm</td><td>750 mm</td><td>850 kg</td><td>3 turbinas T3 de 15 HP</td></tr>
 </tbody></table></div>
-<p>La DIS 1-15 1X7,5 la entregamos en 2025 a una empresa de servicios de granallado del Gran Buenos Aires: cabina de 2,3 × 2,2 × 2,05 m, aspirador de cartuchos 1CL-3 y ciclo automático.</p>
+<p>La <strong>DIS 1-15 1X7,5</strong> es nuestro modelo económico: plato grande, una sola turbina de 7,5 HP y carga de hasta 300 kg, pensada para piezas anchas y livianas. La entregamos en 2025 a una empresa de servicios de granallado del Gran Buenos Aires: cabina de 2,3 × 2,2 × 2,05 m, aspirador de cartuchos 1CL-3 y ciclo automático.</p>
 <p>Todas las turbinas son de fabricación propia, con acople directo al motor. Si tus piezas no entran en ninguno de estos modelos, diseñamos la mesa a medida.</p>
 <h2>Tiempos de granallado de referencia</h2>
 <p>El ciclo se regula con un temporizador. Los tiempos dependen del material, de la forma de la pieza y del abrasivo:</p>
@@ -43,7 +43,7 @@ mesa=f'''<p>La <strong>granalladora de mesa rotativa</strong> (o de plato girato
 {ul(['tipo de pieza, material y fotos;','medidas máximas (diámetro y altura) y peso por pieza;','cuántas piezas entran por carga y producción por turno;','acabado buscado: limpieza, anclaje o shot peening;','tensión disponible en planta.'])}
 {wa('Hola, quiero cotizar una granalladora de mesa rotativa. Pieza: ___ Medida máxima: ___ Peso: ___ Producción: ___')}
 {faq([('¿Para qué sirve una granalladora de mesa rotativa?','Para granallar piezas que se apoyan sobre un plato giratorio y no pueden voltearse ni golpearse: moldes, matrices, discos, bridas y piezas planas o delicadas.'),
-('¿Qué tamaños de mesa fabrican?','La línea DIS va de platos de Ø660 mm con 100 kg de carga hasta Ø2.000 mm con 850 kg, con 1 a 3 turbinas de 5,5 a 20 HP. También hacemos medidas especiales.'),
+('¿Qué tamaños de mesa fabrican?','La línea DIS va de platos de Ø660 mm con 100 kg de carga hasta Ø2.000 mm con 850 kg, con 1 a 3 turbinas de 5,5 a 20 HP, incluido un modelo económico de Ø1.600 mm con una turbina de 7,5 HP. También hacemos medidas especiales.'),
 ('¿Cuánto tarda un ciclo?','Depende del material: 2 a 10 minutos en aluminio y latón, 3 a 15 en fundición y forja. Para una pieza completa se hacen al menos dos ciclos, uno por cara.'),
 ('¿Necesita aire comprimido?','No. La granalla la proyecta una turbina centrífuga con motor eléctrico.'),
 ('¿Se puede hacer a medida?','Sí. El diámetro del plato, la altura útil y la potencia se definen según tus piezas.'),
