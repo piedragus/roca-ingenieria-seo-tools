@@ -25,6 +25,7 @@ mesa=f'''<p>La <strong>granalladora de mesa rotativa</strong> (o de plato girato
 <tr><td>DIS 1-16 2X15</td><td>1.600 mm</td><td>600 mm</td><td>700 kg</td><td>2 turbinas T3 de 15 HP</td></tr>
 <tr><td>DIS 1-20 3X15</td><td>2.000 mm</td><td>750 mm</td><td>850 kg</td><td>3 turbinas T3 de 15 HP</td></tr>
 </tbody></table></div>
+<p>La DIS 1-15 1X7,5 la entregamos en 2025 a una empresa de servicios de granallado del Gran Buenos Aires: cabina de 2,3 × 2,2 × 2,05 m, aspirador de cartuchos 1CL-3 y ciclo automático.</p>
 <p>Todas las turbinas son de fabricación propia, con acople directo al motor. Si tus piezas no entran en ninguno de estos modelos, diseñamos la mesa a medida.</p>
 <h2>Tiempos de granallado de referencia</h2>
 <p>El ciclo se regula con un temporizador. Los tiempos dependen del material, de la forma de la pieza y del abrasivo:</p>
