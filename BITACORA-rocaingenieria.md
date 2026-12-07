@@ -387,3 +387,7 @@ Verificado con curl, después de purgar y precargar WP Rocket: fichas, madre, ca
 ## 2026-11-27 — Tocar la foto del producto abre el visor (roca-galeria-toque.php)
 
 Mismo problema y arreglo que en Línea Magna: la capa .zoomImg tapaba el link y la foto no se podía abrir bien desde el celular (pedido por Agustín para cintas transportadoras; aplica a todos los productos). Script en línea con `nowprocket`. Probado con toque simulado en /producto/cintas-transportadoras/. Revertir: borrar el archivo y vaciar WP Rocket.
+
+## 2026-12-07 — Publicados 7 repuestos de movimiento de materiales
+Pedido de Agustín ("solo algunos", los de mejor nota). Publicados: 26970 sinfín completo, 26936 espira XAR 450, 26934 espira acero, 26932/26930/26928/26926 cangilones plásticos. Imágenes revisadas (renders 1200–1400 px + diagrama "cómo medir"). Se agregó antes del botón de WhatsApp el párrafo "Otros repuestos de la misma línea" con enlaces cruzados (todos dan 200). Backups en `/www/rocaingenieria.com.ar/backups-roca/20261207/` (html + meta.json con status=draft). Revertir: restaurar post_content y volver a draft.
+Quedan en borrador: cinta/rodillos (11), kit tolvas, manguera dual, 8 cartuchos (datos técnicos sin fuente confirmada), criba y sinfín a medida (sin imagen), 2 notas de blog ("Consultá descuentos por volumen" a sacar) y 4 basura (26979, 26706, 26870, 26869).
