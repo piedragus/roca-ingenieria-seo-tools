@@ -414,3 +414,13 @@ Medir en 3–4 semanas: CTR de "granalla", "cinta transportadora", "granalladora
 - "Productos relacionados" en 21 fichas con pocos enlaces entrantes (backups *-pre-relacionados.html).
 - Títulos/metas de 5 categorías; enlace roto /contacto/ → /presupuesto/ en categorías 68 y 72; enlace "filtro-multibolsa/." corregido.
 - Resultado: Product 2→41, FAQPage 0→19, imágenes sin alt 362→32, productos con <5 enlaces entrantes 15→6, 0 errores.
+
+## 2026-12-07 (ronda 2: cabinas, filtros de mangas, tolvas, granalla)
+- Datos de las cotizaciones tipo (SMB `00 COTIZACIONES TIPO DE MAQ`: CAB AIRE COMPRIMIDO, ASPIRADORES 36M/49M/64M/147M, TOLVAS) y de una cotización de filtro pulse jet de oct-2026. Sin clientes.
+- 2569 `cabinas-por-succion`: ahora "Cabinas de granallado y arenado (blastinadoras)", succión y presión en una sola página (comparación, modelos 500S–1500S y 600P–1500P, conversión succión→presión, opcionales, 7 FAQ). URL sin cambios.
+- 26471 filtros de mangas: reescrito. Fuera Nomex/PPS/PTFE y sectores sin respaldo. Dos líneas: pulse jet a medida (ejemplo real 54 m²/50 m³/min) y línea M de sacudido (tabla).
+- 25750 mangas filtrantes: de 29 a ~700 palabras (materiales, bocas, medidas de ejemplo, cuándo cambiar).
+- 2570 tolva-250: ahora "Tolvas de granallado y arenado", tabla TG 35–TG 350.
+- Categoría 65 (manga): descripción reescrita (decía que el sacudido mecánico es "anticuado"), título/meta nuevos sin chocar con la ficha.
+- Granalla: la guía /granalla-de-acero/ queda como página principal; las fichas pasan a "granalla esférica"/"granalla angular" (título y kw). Se sacó el Product duplicado de las dos fichas de granalla (roca-seo-geo.php).
+- llms.txt actualizado. Backups: backups-roca/20261207/*-pre-ronda2.*

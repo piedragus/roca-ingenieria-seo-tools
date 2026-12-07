@@ -57,7 +57,7 @@ add_filter( 'wpseo_schema_graph', function ( $graph, $context ) {
 	/* 3. Product para fichas sin Product propio. */
 	if ( is_singular( 'product' ) ) {
 		$id  = get_queried_object_id();
-		$ya  = false;
+		$ya  = function_exists( 'roca_granalla_ids' ) && isset( roca_granalla_ids()[ $id ] ); /* granalla: Product con precio lo agrega roca-seo-schema.php */
 		foreach ( $graph as $n ) {
 			$t = isset( $n['@type'] ) ? (array) $n['@type'] : array();
 			if ( in_array( 'Product', $t, true ) ) { $ya = true; break; }
