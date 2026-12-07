@@ -14,7 +14,7 @@ mesa=f'''<p>La <strong>granalladora de mesa rotativa</strong> (o de plato girato
 <p>El operario carga las piezas sobre el plato con la puerta abierta. Al cerrar, el plato gira y una turbina inclinada proyecta granalla sobre la superficie expuesta. Cuando termina el ciclo se da vuelta la pieza, si hace falta granallar la otra cara, y se repite.</p>
 <p>El plato gira apoyado en una crapodina central y rodamientos de soporte, dimensionados según el diámetro y el peso de la carga.</p>
 <h2>Modelos de la línea DIS</h2>
-<p>El nombre del modelo dice cómo es la máquina: <strong>DIS 1-16 2X15</strong> es una mesa de Ø1.600 mm con 2 turbinas de 15 HP.</p>
+<p>El nombre del modelo dice cómo es la máquina: <strong>DIS 1-20 3X15</strong> es una mesa de Ø2.000 mm con 3 turbinas de 15 HP.</p>
 <div style="overflow-x:auto"><table>
 <thead><tr><th>Modelo</th><th>Diámetro del plato</th><th>Altura máxima de pieza</th><th>Peso máximo sobre el plato</th><th>Turbinas</th></tr></thead>
 <tbody>
