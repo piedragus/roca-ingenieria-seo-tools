@@ -407,3 +407,10 @@ Medir en 3–4 semanas: CTR de "granalla", "cinta transportadora", "granalladora
 - Títulos/metas/kw Yoast de 29 páginas (metas.json); backup metas-pre.json.
 - Auditoría: 53 URLs 200, 1 H1 c/u, 0 enlaces internos rotos. Pendiente: 16 productos con <300 palabras; tubos 26990 en borrador (faltan fotos sin logo).
 - Regla: nunca nombrar clientes en la web.
+
+## 2026-12-07 (noche) — revisión completa SEO/GEO
+- mu-plugin roca-seo-geo.php: descripción de categorías impresa en el HTML (antes por JS, invisible para crawlers de IA); WPCode 26865 pasado a borrador. FAQPage desde "Preguntas frecuentes" (19 URLs). Product en las 41 fichas (sin precio). alt automático en el carrusel global. Revertir: borrar el archivo y reactivar 26865.
+- llms.txt reescrito con guías, todos los productos y datos clave (backup llms.txt.pre).
+- "Productos relacionados" en 21 fichas con pocos enlaces entrantes (backups *-pre-relacionados.html).
+- Títulos/metas de 5 categorías; enlace roto /contacto/ → /presupuesto/ en categorías 68 y 72; enlace "filtro-multibolsa/." corregido.
+- Resultado: Product 2→41, FAQPage 0→19, imágenes sin alt 362→32, productos con <5 enlaces entrantes 15→6, 0 errores.

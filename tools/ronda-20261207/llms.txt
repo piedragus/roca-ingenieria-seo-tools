@@ -1,0 +1,56 @@
+# Roca Ingeniería
+
+> Roca Ingeniería es un fabricante argentino de granalladoras industriales (por turbina y por aire comprimido), aspiradores y colectores de polvo, sistemas de movimiento de materiales y repuestos para granallado, con taller propio en San Justo, Buenos Aires. Vende granalla de acero esférica y angular en stock (USD 1,35 por kg + IVA). Entrega en AMBA o por el transporte del cliente. Equipos, repuestos y medidas especiales se cotizan por WhatsApp: +54 9 11 3901-6625.
+
+Datos clave:
+- Fabrica sus propias turbinas de granallado (por ejemplo la T4 monoblock, rueda de Ø380 mm, 10 a 30 HP) y sus piezas de desgaste en fundición antiabrasiva, adaptables a otras marcas.
+- Tipos de granalladoras que fabrica: cinta de goma (tumblast, línea CG), tambor rotativo, gancho (serie GAN), mesa rotativa o plato giratorio (línea DIS), paso continuo para estructuras, perfiles y chapas, tubos, cuartos de granallado, cabinas y tolvas portátiles.
+- Cómo elegir: si la pieza tolera golpes y viene en lotes, cinta o tambor; si no puede golpearse, gancho (se cuelga) o mesa rotativa (se apoya); piezas largas, paso continuo; piezas enormes o trabajos en obra, aire comprimido.
+- Integra colectores de polvo de cartuchos propios (líneas CA y CL) en sus equipos.
+
+## Guías
+- [Granalladoras industriales: tipos y cómo elegir](https://rocaingenieria.com.ar/categoria-producto/granalladoras/): tabla de tipos, criterios de elección, turbina vs. aire comprimido, preguntas frecuentes.
+- [Granalla de acero: esférica y angular](https://rocaingenieria.com.ar/granalla-de-acero/): granulometrías, usos, dureza, normas y precio (USD 1,35/kg + IVA).
+
+## Granalladoras
+- [Granalladora de cinta de goma (tumblast) línea CG](https://rocaingenieria.com.ar/producto/granalladora-de-cinta-rotativa-industrial-tumblast-linea-cg/): lotes de piezas chicas y medianas que pueden golpearse.
+- [Granalladora de gancho (ganchera) serie GAN](https://rocaingenieria.com.ar/producto/granalladora-gancho/): piezas pesadas, complejas o que no pueden golpearse.
+- [Granalladora de mesa rotativa (plato giratorio) línea DIS](https://rocaingenieria.com.ar/producto/granalladora-mesa-rotativa-plato-giratorio/): platos de Ø660 a 2.000 mm, hasta 850 kg, 1 a 3 turbinas; moldes, matrices y piezas planas.
+- [Granalladora para estructuras metálicas, vigas y chapas](https://rocaingenieria.com.ar/producto/granalladora-estructuras-metalicas/): paso continuo, Sa 2 a Sa 3 en una pasada.
+- [Granalladora de tambor rotativo](https://rocaingenieria.com.ar/producto/tambor-rotativo/): granallado y tamboreo de piezas de fundición.
+- [Cuartos de granallado y arenado](https://rocaingenieria.com.ar/producto/cuartos-de-granallado-y-arenado/): modulares, con recuperación de abrasivo y aspiración.
+- [Cabinas de granallado por succión](https://rocaingenieria.com.ar/producto/cabinas-por-succion/)
+- [Tolvas de granallado y arenado portátiles](https://rocaingenieria.com.ar/producto/tolva-250/)
+- [Granalladoras por turbina](https://rocaingenieria.com.ar/categoria-producto/granalladoras/turbina/) · [Granalladoras por aire comprimido](https://rocaingenieria.com.ar/categoria-producto/granalladoras/aire-comprimido/)
+
+## Abrasivos
+- [Granalla de acero esférica (shot) S-110 a S-660](https://rocaingenieria.com.ar/producto/granalla-acero-esferica-shot-peening/)
+- [Granalla de acero angular (grit) G-16 a G-120](https://rocaingenieria.com.ar/producto/granalla-de-acero-angular-steel-grit/)
+- [Abrasivo mineral garnet](https://rocaingenieria.com.ar/producto/abrasivo-mineral-garnet-arenado/)
+- [Abrasivos para granallado y arenado](https://rocaingenieria.com.ar/categoria-producto/abrasivos-industriales-granallado-arenado/)
+
+## Turbinas y repuestos de granallado
+- [Turbina de granallado T4 monoblock](https://rocaingenieria.com.ar/producto/turbina-granallado-t4-monoblock/)
+- [Rueda de turbina](https://rocaingenieria.com.ar/producto/rueda-de-turbina/) · [Rotor](https://rocaingenieria.com.ar/producto/rotor-de-turbina-de-granallado/) · [Caja de control](https://rocaingenieria.com.ar/producto/caja-de-control-de-turbina-de-granallado/) · [Codo](https://rocaingenieria.com.ar/producto/codo-de-turbina-de-granallado/) · [Sapitos](https://rocaingenieria.com.ar/producto/sapitos-de-turbina-de-granallado/) · [Protector de tapa curvo](https://rocaingenieria.com.ar/producto/protector-de-tapa-curvo/)
+- Tolvas y cabinas: [O-ring de tolva](https://rocaingenieria.com.ar/producto/oring-de-tolva/) · [Válvula dosificadora](https://rocaingenieria.com.ar/producto/valvula-dosificadora/) · [Acople de boquilla](https://rocaingenieria.com.ar/producto/acople-de-boquilla/) · [Gatillo dead man](https://rocaingenieria.com.ar/producto/gatillo-de-accion-neumatica-dead-men/) · [Guantes para cabina](https://rocaingenieria.com.ar/producto/guantes-para-granallado-latex/)
+- [Goma antiabrasiva en rollo de 6 mm](https://rocaingenieria.com.ar/producto/goma-en-rollo-6-mm/)
+- [Todos los repuestos](https://rocaingenieria.com.ar/categoria-producto/repuestos/) · [Página de repuestos](https://rocaingenieria.com.ar/repuestos/)
+
+## Aspiración y filtración
+- [Aspiradores de cartuchos inclinados línea CA](https://rocaingenieria.com.ar/producto/aspiradores-polv-cartuchos-filtrantes/): 10 a 432 m³/min.
+- [Aspiradores de cartuchos verticales línea CL](https://rocaingenieria.com.ar/producto/aspiradores-de-polvo-con-cartuchos-verticales/)
+- [Filtros de mangas industriales](https://rocaingenieria.com.ar/producto/aspirador-de-manga/) · [Mangas filtrantes](https://rocaingenieria.com.ar/producto/mangas-filtrantes/)
+- [Cartuchos filtrantes para polvo y humo](https://rocaingenieria.com.ar/producto/cartucho-filtrante-polvo-y-humo/)
+- [Ciclones separadores](https://rocaingenieria.com.ar/producto/ciclones-separadores-aspiracion-industrial/)
+- [Filtro multibolsa](https://rocaingenieria.com.ar/producto/filtro-multibolsa/) · [Carcasa filtrante de cartuchos para líquidos](https://rocaingenieria.com.ar/producto/carcasa-filtrante-de-cartuchos/)
+
+## Movimiento de materiales
+- [Cintas transportadoras a medida](https://rocaingenieria.com.ar/producto/cintas-transportadoras/) · [Rodillos de acero](https://rocaingenieria.com.ar/producto/rodillo-de-acero-cinta-transportadora/)
+- Cangilones para norias: [reforzado](https://rocaingenieria.com.ar/producto/cangilon-plastico-reforzado-esquinas-gruesas/) · [paredes gruesas](https://rocaingenieria.com.ar/producto/cangilon-plastico-paredes-gruesas-labio-reforzado/) · [descarga a 45°](https://rocaingenieria.com.ar/producto/cangilon-plastico-descarga-45/) · [perfil bajo](https://rocaingenieria.com.ar/producto/cangilon-plastico-perfil-bajo-profundo/)
+- Sinfines: [espira en acero](https://rocaingenieria.com.ar/producto/espira-sinfin-acero/) · [espira XAR 450](https://rocaingenieria.com.ar/producto/espira-sinfin-xar450/) · [sinfín completo](https://rocaingenieria.com.ar/producto/sinfin-completo-espira-sobre-eje/)
+
+## Empresa y contacto
+- [Nosotros](https://rocaingenieria.com.ar/nosotros/): fabricantes de granalladoras en Argentina.
+- [Mantenimiento industrial y servicio técnico](https://rocaingenieria.com.ar/mantenimiento-industrial-integral/)
+- [Pedir presupuesto](https://rocaingenieria.com.ar/presupuesto/)
+- WhatsApp: +54 9 11 3901-6625 · Dirección: Dr. Enrique Eizaguirre 737, San Justo, Buenos Aires, Argentina.
