@@ -23,10 +23,11 @@ mesa=f'''<p>La <strong>granalladora de mesa rotativa</strong> (o de plato girato
 <tr><td>DIS 1-6 1X5,5</td><td>660 mm</td><td>400 mm</td><td>100 kg</td><td>1 turbina T2 de 5,5 HP</td></tr>
 <tr><td>DIS 1-6 1X7,5</td><td>660 mm</td><td>400 mm</td><td>100 kg</td><td>1 turbina T3 de 7,5 HP</td></tr>
 <tr><td>DIS 1-10 1X10</td><td>1.000 mm</td><td>500 mm</td><td>500 kg</td><td>1 turbina T3 de 10 HP</td></tr>
+<tr><td>DIS 1-15 1X7,5</td><td>1.600 mm (pieza hasta Ø1.500)</td><td>300 mm</td><td>300 kg</td><td>1 turbina T3 de 7,5 HP</td></tr>
 <tr><td>DIS 1-16 1X20</td><td>1.600 mm</td><td>500 mm</td><td>600 kg</td><td>1 turbina T4 de 20 HP</td></tr>
 <tr><td>DIS 1-20 3X15</td><td>2.000 mm</td><td>750 mm</td><td>850 kg</td><td>3 turbinas T3 de 15 HP</td></tr>
 </tbody></table></div>
-<p>La <strong>DIS 1-15 1X7,5</strong> es nuestro modelo económico: plato grande, una sola turbina de 7,5 HP y carga de hasta 300 kg, pensada para piezas anchas y livianas. La entregamos en 2025 a una empresa de servicios de granallado del Gran Buenos Aires: cabina de 2,3 × 2,2 × 2,05 m, aspirador de cartuchos 1CL-3 y ciclo automático.</p>
+<p>La <strong>DIS 1-15 1X7,5</strong> es nuestro modelo económico: plato grande, una sola turbina de 7,5 HP y carga de hasta 300 kg, pensada para piezas anchas y livianas.</p>
 <p>Todas las turbinas son de fabricación propia, con acople directo al motor. Si tus piezas no entran en ninguno de estos modelos, diseñamos la mesa a medida.</p>
 <h2>Tiempos de granallado de referencia</h2>
 <p>El ciclo se regula con un temporizador. Los tiempos dependen del material, de la forma de la pieza y del abrasivo:</p>
