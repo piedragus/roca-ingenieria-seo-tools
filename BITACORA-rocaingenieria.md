@@ -391,3 +391,12 @@ Mismo problema y arreglo que en Línea Magna: la capa .zoomImg tapaba el link y 
 ## 2026-12-07 — Publicados 7 repuestos de movimiento de materiales
 Pedido de Agustín ("solo algunos", los de mejor nota). Publicados: 26970 sinfín completo, 26936 espira XAR 450, 26934 espira acero, 26932/26930/26928/26926 cangilones plásticos. Imágenes revisadas (renders 1200–1400 px + diagrama "cómo medir"). Se agregó antes del botón de WhatsApp el párrafo "Otros repuestos de la misma línea" con enlaces cruzados (todos dan 200). Backups en `/www/rocaingenieria.com.ar/backups-roca/20261207/` (html + meta.json con status=draft). Revertir: restaurar post_content y volver a draft.
 Quedan en borrador: cinta/rodillos (11), kit tolvas, manguera dual, 8 cartuchos (datos técnicos sin fuente confirmada), criba y sinfín a medida (sin imagen), 2 notas de blog ("Consultá descuentos por volumen" a sacar) y 4 basura (26979, 26706, 26870, 26869).
+
+## 2026-12-07 — Ronda Search Console (pedido de Agustín: 1 granalla, 2 cintas, 3 granalladoras)
+Datos GSC 28 d vs 28 d previos: clics ~122 vs ~156, impresiones estables; problema = CTR bajo ("granalla" pos 4 con 0 clics; cintas 2.563 impr / 0,9 %; estructuras 674 impr / 5 clics; gancho pos 5,5 / 1 clic).
+Cambios (scripts y textos en `tools/ronda-20261207/`, backups en `/www/rocaingenieria.com.ar/backups-roca/20261207/`):
+- Granalla esférica, angular y guía: precio USD 1,35/kg + IVA en el título de Yoast; se sacó "Consultá descuentos por volumen" de metas y cuerpos; FAQ y enlaces a granalladoras; ortografía.
+- Cintas transportadoras (26546): reescritura completa (tipos, repuestos enlazados a los 7 publicados hoy + rodillo de acero, qué necesitamos, FAQ, WhatsApp), título y meta nuevos.
+- Granalladora de gancho, de estructuras y tumblast: H1 del contenido pasado a H2 (había dos H1), ortografía, sección de turbinas y repuestos (T4, rueda, rotor, caja de control, codo, sapitos), qué necesitamos, FAQ, WhatsApp, títulos/metas orientados a CTR. Tumblast reposicionada como "granalladora de cinta de goma" (no se creó página nueva para no canibalizar).
+- Windsor: se deseleccionaron 6 cuentas (GA4 x3, GBP, GSC armaduras y lineamagna) para volver al plan Free; queda solo GSC rocaingenieria.
+Medir en 3–4 semanas: CTR de "granalla", "cinta transportadora", "granalladora de gancho/estructuras".
