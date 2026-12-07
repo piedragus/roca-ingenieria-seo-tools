@@ -14,15 +14,25 @@ mesa=f'''<p>La <strong>granalladora de mesa rotativa</strong> (o de plato girato
 <p>El operario carga las piezas sobre el plato con la puerta abierta. Al cerrar, el plato gira y una turbina inclinada proyecta granalla sobre la superficie expuesta. Cuando termina el ciclo se da vuelta la pieza, si hace falta granallar la otra cara, y se repite.</p>
 <p>El plato gira apoyado en una crapodina central y rodamientos de soporte, dimensionados según el diámetro y el peso de la carga.</p>
 <h2>Modelos de la línea DIS</h2>
+<p>El nombre del modelo dice cómo es la máquina: <strong>DIS 1-16 2X15</strong> es una mesa de Ø1.600 mm con 2 turbinas de 15 HP.</p>
 <div style="overflow-x:auto"><table>
-<thead><tr><th>Modelo</th><th>Turbina</th><th>Potencia</th><th>Aspirador de polvo</th></tr></thead>
+<thead><tr><th>Modelo</th><th>Diámetro del plato</th><th>Altura máxima de pieza</th><th>Peso máximo sobre el plato</th><th>Turbinas</th></tr></thead>
 <tbody>
-<tr><td>DIS 1-6</td><td>1 × T2, acople directo</td><td>5,5 HP</td><td>Cartuchos 2CA2</td></tr>
-<tr><td>DIS 1-10</td><td>1 × T3 inclinada, acople directo</td><td>10 HP</td><td>Cartuchos 2CA3</td></tr>
+<tr><td>DIS 1-6 1X5,5</td><td>660 mm</td><td>400 mm</td><td>100 kg</td><td>1 turbina T2 de 5,5 HP</td></tr>
+<tr><td>DIS 1-6 1X7,5</td><td>660 mm</td><td>400 mm</td><td>100 kg</td><td>1 turbina T3 de 7,5 HP</td></tr>
+<tr><td>DIS 1-10 1X10</td><td>1.000 mm</td><td>500 mm</td><td>500 kg</td><td>1 turbina T3 de 10 HP</td></tr>
+<tr><td>DIS 1-16 1X20</td><td>1.600 mm</td><td>500 mm</td><td>600 kg</td><td>1 turbina de 20 HP</td></tr>
+<tr><td>DIS 1-16 2X15</td><td>1.600 mm</td><td>600 mm</td><td>700 kg</td><td>2 turbinas T3 de 15 HP</td></tr>
+<tr><td>DIS 1-20 3X15</td><td>2.000 mm</td><td>750 mm</td><td>850 kg</td><td>3 turbinas T3 de 15 HP</td></tr>
 </tbody></table></div>
-<p>El diámetro del plato, la altura útil y la potencia se definen según tus piezas. Si necesitás otra medida, la diseñamos.</p>
+<p>Todas las turbinas son de fabricación propia, con acople directo al motor. Si tus piezas no entran en ninguno de estos modelos, diseñamos la mesa a medida.</p>
+<h2>Tiempos de granallado de referencia</h2>
+<p>El ciclo se regula con un temporizador. Los tiempos dependen del material, de la forma de la pieza y del abrasivo:</p>
+{ul(['Llantas de aluminio: 1 a 3 minutos.','Aluminio y latón: 2 a 10 minutos.','Fundición gris y nodular: 3 a 15 minutos.','Forja: 3 a 15 minutos.','Moldes de fundición para botellas de vidrio: 2 a 8 minutos, según la complejidad del molde.'])}
+<p>Para granallar una pieza completa hacen falta como mínimo dos ciclos: primero una cara y después la que quedó apoyada.</p>
+<p>En los modelos grandes el ciclo es automático: con las piezas cargadas se cierra la puerta (opcionalmente neumática), se presiona "ciclo", arrancan la turbina y el giro del plato y, al cumplirse el tiempo, se corta la granalla y se detiene la turbina antes de abrir.</p>
 <h2>Qué incluye el equipo</h2>
-{ul(['Cabina de granallado con puerta de carga.','Revestimiento interno de goma y fundición antiabrasiva.',f"Turbina de granallado de fabricación propia, con acople directo al motor.",'Elevador de cangilones con accionamiento.','Separador de polvo con válvula de descarga de abrasivo y decantador de granalla.',f"{a(P+'aspiradores-polv-cartuchos-filtrantes/','Aspirador de polvo de cartuchos')} línea CA.",'Tablero eléctrico de comando y potencia.','Opcional: cargador automático de granalla y juego de repuestos de turbina.'])}
+{ul(['Cabina de chapa de acero de 6 a 13 mm, con puerta de carga y traba de cierre.','Revestimiento interno de goma y fundición antiabrasiva.',f"Turbina de granallado de fabricación propia, con acople directo al motor.",'Elevador de cangilones con accionamiento.','Separador de polvo con válvula de descarga de abrasivo y decantador de granalla.',f"{a(P+'aspiradores-polv-cartuchos-filtrantes/','Aspirador de polvo de cartuchos')} línea CA.",'Tablero eléctrico de comando y potencia.','Opcional: cargador automático de granalla y juego de repuestos de turbina.'])}
 <h2>Qué piezas se granallan en una mesa rotativa</h2>
 {ul(['moldes y matrices (por ejemplo, moldes para vidrio y matrices de extrusión);','piezas planas: discos, bridas, tapas, placas;','engranajes y piezas mecanizadas que no pueden golpearse;','piezas de fundición y forja de tamaño mediano;','piezas para shot peening en una cara.'])}
 <h2>Turbinas, repuestos y abrasivo</h2>
@@ -33,13 +43,14 @@ mesa=f'''<p>La <strong>granalladora de mesa rotativa</strong> (o de plato girato
 {ul(['tipo de pieza, material y fotos;','medidas máximas (diámetro y altura) y peso por pieza;','cuántas piezas entran por carga y producción por turno;','acabado buscado: limpieza, anclaje o shot peening;','tensión disponible en planta.'])}
 {wa('Hola, quiero cotizar una granalladora de mesa rotativa. Pieza: ___ Medida máxima: ___ Peso: ___ Producción: ___')}
 {faq([('¿Para qué sirve una granalladora de mesa rotativa?','Para granallar piezas que se apoyan sobre un plato giratorio y no pueden voltearse ni golpearse: moldes, matrices, discos, bridas y piezas planas o delicadas.'),
-('¿Qué turbina lleva?','Según el modelo, una turbina T2 de 5,5 HP o una T3 inclinada de 10 HP, ambas de fabricación propia y con acople directo al motor.'),
+('¿Qué tamaños de mesa fabrican?','La línea DIS va de platos de Ø660 mm con 100 kg de carga hasta Ø2.000 mm con 850 kg, con 1 a 3 turbinas de 5,5 a 20 HP. También hacemos medidas especiales.'),
+('¿Cuánto tarda un ciclo?','Depende del material: 2 a 10 minutos en aluminio y latón, 3 a 15 en fundición y forja. Para una pieza completa se hacen al menos dos ciclos, uno por cara.'),
 ('¿Necesita aire comprimido?','No. La granalla la proyecta una turbina centrífuga con motor eléctrico.'),
 ('¿Se puede hacer a medida?','Sí. El diámetro del plato, la altura útil y la potencia se definen según tus piezas.'),
 ('¿Hacen el repuesto del plato?','Sí. Fabricamos y reponemos platos giratorios, también para equipos de otras marcas.')])}'''
 out['mesa']=dict(title='Granalladora de mesa rotativa (plato giratorio) línea DIS',slug='granalladora-mesa-rotativa-plato-giratorio',content=mesa,
  ytitle='Granalladora de mesa rotativa (plato giratorio) línea DIS | Roca',
- ymeta='Granalladora de mesa rotativa o plato giratorio línea DIS para piezas planas o delicadas que no pueden golpearse. Turbina propia de 5,5 a 10 HP. Cotizá por WhatsApp.',
+ ymeta='Granalladora de mesa rotativa (plato giratorio) línea DIS para piezas que no pueden golpearse. Platos de Ø660 a 2.000 mm, hasta 850 kg, 1 a 3 turbinas.',
  kw='granalladora de mesa rotativa',excerpt='Granalladora de mesa rotativa o plato giratorio para piezas planas, pesadas o delicadas que no pueden voltearse. Línea DIS con turbina propia.')
 tubos=f'''<p>Roca Ingeniería fabrica <strong>granalladoras para tubos</strong> por turbina y por aire comprimido, para granallado <strong>exterior e interior</strong> de caños de acero. Las usan fabricantes de cañerías, estructuras y talleres de pintura que necesitan dejar el tubo limpio y con anclaje antes de pintar o revestir.</p>
 <h2>Granalladora de tubos exterior por turbina</h2>
