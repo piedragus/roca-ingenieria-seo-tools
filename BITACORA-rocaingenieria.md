@@ -400,3 +400,10 @@ Cambios (scripts y textos en `tools/ronda-20261207/`, backups en `/www/rocaingen
 - Granalladora de gancho, de estructuras y tumblast: H1 del contenido pasado a H2 (había dos H1), ortografía, sección de turbinas y repuestos (T4, rueda, rotor, caja de control, codo, sapitos), qué necesitamos, FAQ, WhatsApp, títulos/metas orientados a CTR. Tumblast reposicionada como "granalladora de cinta de goma" (no se creó página nueva para no canibalizar).
 - Windsor: se deseleccionaron 6 cuentas (GA4 x3, GBP, GSC armaduras y lineamagna) para volver al plan Free; queda solo GSC rocaingenieria.
 Medir en 3–4 semanas: CTR de "granalla", "cinta transportadora", "granalladora de gancho/estructuras".
+
+## 2026-12-07 (tarde) — mesa rotativa, guía de tipos y auditoría
+- Publicada /producto/granalladora-mesa-rotativa-plato-giratorio/ (26989): 6 modelos DIS desde cotizaciones tipo, fotos reales con logo viejo borrado, sin nombres de clientes. Enlazada desde gancho y tumblast.
+- Categoría Granalladoras (term 66) reescrita como guía "tipos y cómo elegir": tabla de 9 tipos, criterios, turbina vs aire, FAQ. Backup: backups-roca/20261207/cat66-granalladoras.html. La descripción se inyecta por JS (snippet del sitio), por eso sin schema FAQ.
+- Títulos/metas/kw Yoast de 29 páginas (metas.json); backup metas-pre.json.
+- Auditoría: 53 URLs 200, 1 H1 c/u, 0 enlaces internos rotos. Pendiente: 16 productos con <300 palabras; tubos 26990 en borrador (faltan fotos sin logo).
+- Regla: nunca nombrar clientes en la web.
