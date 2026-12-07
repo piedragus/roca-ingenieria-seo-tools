@@ -12,7 +12,9 @@ mesa=f'''<p>La <strong>granalladora de mesa rotativa</strong> (o de plato girato
 <p>Fabricamos estos equipos a medida en nuestro taller, con turbinas y repuestos propios.</p>
 <h2>Cómo funciona la granalladora de mesa rotativa</h2>
 <p>El operario carga las piezas sobre el plato con la puerta abierta. Al cerrar, el plato gira y una turbina inclinada proyecta granalla sobre la superficie expuesta. Cuando termina el ciclo se da vuelta la pieza, si hace falta granallar la otra cara, y se repite.</p>
+<figure style="max-width:480px;margin:1.5em auto"><img src="https://rocaingenieria.com.ar/wp-content/uploads/2026/12/mesa-rotativa-plato-matrices-extrusion.jpg" alt="Plato giratorio de granalladora de mesa rotativa cargado con matrices de extrusión" width="899" height="1599" loading="lazy"><figcaption>Plato giratorio cargado con matrices de extrusión, listas para granallar.</figcaption></figure>
 <p>El plato gira apoyado en una crapodina central y rodamientos de soporte, dimensionados según el diámetro y el peso de la carga.</p>
+<figure style="max-width:480px;margin:1.5em auto"><img src="https://rocaingenieria.com.ar/wp-content/uploads/2026/12/granalladora-mesa-rotativa-roca-tablero.jpg" alt="Granalladora de mesa rotativa Roca instalada, con elevador de cangilones, plataforma y tablero eléctrico" width="899" height="1599" loading="lazy"><figcaption>Granalladora de mesa rotativa Roca instalada: cabina, elevador de cangilones con plataforma de mantenimiento y tablero de comando.</figcaption></figure>
 <h2>Modelos de la línea DIS</h2>
 <p>El nombre del modelo dice cómo es la máquina: <strong>DIS 1-20 3X15</strong> es una mesa de Ø2.000 mm con 3 turbinas de 15 HP.</p>
 <div style="overflow-x:auto"><table>
