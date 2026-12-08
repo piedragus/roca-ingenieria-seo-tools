@@ -431,3 +431,9 @@ Medir en 3–4 semanas: CTR de "granalla", "cinta transportadora", "granalladora
 - mu-plugin `roca-cta.php`: botones "Cotizar por WhatsApp" (+54 11 3901-6625, número de Joinchat, con texto prearmado con el producto y la URL) y mail, en todas las fichas (debajo de la descripción corta) y categorías (debajo de la grilla). Scripts con `data-nowprocket` y arranque aunque DOMContentLoaded ya haya pasado. Revertir: borrar el archivo.
 - WP Rocket: vida del caché 10 h → 7 días; Delay JS excluye `joinchat`, `roca-prod-cta`, `roca-cat-cta` y `roca-cat-desc`. La descripción de categoría (roca-seo-geo) también quedaba al pie hasta que el usuario interactuara. Backup en `wp_rocket_settings.pre-ronda.json`.
 - Pendiente de Agustín: número +54 11 2539-2003 en el `_joinchat` de 26563/26615/26619 (¿de quién es?), segunda dirección Mendoza 4053 en la home, tambor 2573 "sin stock", fotos con el logo viejo (40 productos), archivo `prolec-para-fimaqh` (posible cliente).
+
+## 2026-12-08 — Search Console: error crítico en "Fragmentos de productos"
+- Aviso de GSC (04:52): "Debe especificarse offers, review o aggregateRating". Causa: `roca-seo-geo.php` (7/12), sección 3, agregaba un `Product` sin `offers` a las fichas sin precio.
+- Arreglo: sección 3 desactivada (se reactiva con `define('ROCA_PRODUCT_SIN_PRECIO', true)` solo si hay precios). La granalla sigue con su Product con precio (roca-seo-schema.php). Caché de WP Rocket purgada.
+- Backup: `backups-roca/20261208/roca-seo-geo.php.antes-product`. Verificado: granalla 1 Product con offers; oring, tambor, carcasa sin Product.
+- Falta: en GSC → Fragmentos de productos → "Validar corrección" (lo hace Agustín o la sesión con acceso a GSC).

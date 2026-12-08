@@ -54,10 +54,12 @@ add_filter( 'wpseo_schema_graph', function ( $graph, $context ) {
 		}
 		$graph[] = array( '@type' => 'FAQPage', '@id' => $url . '#faq', 'isPartOf' => array( '@id' => $url ), 'mainEntity' => $ents );
 	}
-	/* 3. Product para fichas sin Product propio. */
-	if ( is_singular( 'product' ) ) {
+	/* 3. Product para fichas sin Product propio. DESACTIVADO 2026-12-08: Search Console marca error crítico
+	 * "Debe especificarse offers, review o aggregateRating" (Fragmentos de productos) y estas fichas no tienen precio.
+	 * Reactivar solo si se cargan precios: define( 'ROCA_PRODUCT_SIN_PRECIO', true ). */
+	if ( defined( 'ROCA_PRODUCT_SIN_PRECIO' ) && ROCA_PRODUCT_SIN_PRECIO && is_singular( 'product' ) ) {
 		$id  = get_queried_object_id();
-		$ya  = false;
+		$ya  = function_exists( 'roca_granalla_ids' ) && isset( roca_granalla_ids()[ $id ] ); /* granalla: Product con precio lo agrega roca-seo-schema.php */
 		foreach ( $graph as $n ) {
 			$t = isset( $n['@type'] ) ? (array) $n['@type'] : array();
 			if ( in_array( 'Product', $t, true ) ) { $ya = true; break; }
