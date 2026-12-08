@@ -424,3 +424,10 @@ Medir en 3–4 semanas: CTR de "granalla", "cinta transportadora", "granalladora
 - Categoría 65 (manga): descripción reescrita (decía que el sacudido mecánico es "anticuado"), título/meta nuevos sin chocar con la ficha.
 - Granalla: la guía /granalla-de-acero/ queda como página principal; las fichas pasan a "granalla esférica"/"granalla angular" (título y kw). Se sacó el Product duplicado de las dos fichas de granalla (roca-seo-geo.php).
 - llms.txt actualizado. Backups: backups-roca/20261207/*-pre-ronda2.*
+
+## 2026-12-08 (auditoría completa + arreglos seguros)
+- Auditoría en `auditoria-20261208/` (AUDITORIA.md, urls.csv, productos.csv, imagenes.csv). 66 URLs con 200; 0 links rotos.
+- **/presupuesto/ (25794) estaba roto**: mostraba el shortcode `[yith_ywraq_request_quote]` (plugin YITH inactivo). Ahora tiene un botón de WhatsApp, mail, link al formulario `/#contacto` y la lista de qué datos mandar. Backup en `backups-roca/20261208/25794-pre-ronda.json`.
+- mu-plugin `roca-cta.php`: botones "Cotizar por WhatsApp" (+54 11 3901-6625, número de Joinchat, con texto prearmado con el producto y la URL) y mail, en todas las fichas (debajo de la descripción corta) y categorías (debajo de la grilla). Scripts con `data-nowprocket` y arranque aunque DOMContentLoaded ya haya pasado. Revertir: borrar el archivo.
+- WP Rocket: vida del caché 10 h → 7 días; Delay JS excluye `joinchat`, `roca-prod-cta`, `roca-cat-cta` y `roca-cat-desc`. La descripción de categoría (roca-seo-geo) también quedaba al pie hasta que el usuario interactuara. Backup en `wp_rocket_settings.pre-ronda.json`.
+- Pendiente de Agustín: número +54 11 2539-2003 en el `_joinchat` de 26563/26615/26619 (¿de quién es?), segunda dirección Mendoza 4053 en la home, tambor 2573 "sin stock", fotos con el logo viejo (40 productos), archivo `prolec-para-fimaqh` (posible cliente).
