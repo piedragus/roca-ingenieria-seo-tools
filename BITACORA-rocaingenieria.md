@@ -437,3 +437,4 @@ Medir en 3–4 semanas: CTR de "granalla", "cinta transportadora", "granalladora
 - Arreglo: sección 3 desactivada (se reactiva con `define('ROCA_PRODUCT_SIN_PRECIO', true)` solo si hay precios). La granalla sigue con su Product con precio (roca-seo-schema.php). Caché de WP Rocket purgada.
 - Backup: `backups-roca/20261208/roca-seo-geo.php.antes-product`. Verificado: granalla 1 Product con offers; oring, tambor, carcasa sin Product.
 - Falta: en GSC → Fragmentos de productos → "Validar corrección" (lo hace Agustín o la sesión con acceso a GSC).
+- 21:58: GSC no dejó validar (2 fichas seguían con Product sin offers): la purga `wp rocket clean` lanzada en segundo plano no corrió y quedaba caché de las 09:xx. Se borró a mano `wp-content/cache/wp-rocket/rocaingenieria.com.ar/producto/` (90 archivos). Verificadas las 41 fichas publicadas: 0 con Product sin offers. **Para purgar, borrar la carpeta de caché; no confiar en `wp rocket clean` con nohup.**
