@@ -451,3 +451,8 @@ Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA gl
 - Agustín aprobó corregir el número. `wa.me/541139016625` → `wa.me/5491139016625` en: mu-plugin `roca-cta.php` (CTA global de fichas y categorías), 51 posts/páginas/productos (sin tocar revisiones), 2 descripciones de categoría y el teléfono de Joinchat (`+5491139016625`).
 - Respaldo y script: `/www/rocaingenieria.com.ar/backups-roca/wa9-20261211/` (`backup.json` con el contenido anterior, `roca-cta.php.antes`, `wa9.php`). Caché de WP Rocket vaciada. Verificado en vivo: solo aparece el número con 9.
 - "Cinta con pesaje continuo" queda en el hub 26546: Agustín confirmó que Roca la hace.
+
+## 2026-12-11 — Ficha nueva: balanza para cinta (pesaje continuo), en borrador
+- Agustín confirmó que Roca hizo pesaje continuo y pidió ponerlo "como un módulo aparte". Producto 27062 (borrador), slug `balanza-para-cinta-transportadora-pesaje-continuo`, cat. 73. Texto basado en el manual del sistema de pesaje de 2023 y en la propuesta de calibración; sin nombre de cliente y sin cifras de precisión.
+- Render nuevo `balanza_cinta` (modelos_transportadores.py): imagen principal 27063, galería 27064, og/twitter 27065. Script y JSON en `tools/ronda-20261211-pesaje/`, en el server `backups-roca/pesaje-20261211/`.
+- Pendiente: publicar y enlazar desde el hub 26546 y desde la ficha de artesa 27018.
