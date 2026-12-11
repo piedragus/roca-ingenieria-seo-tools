@@ -446,3 +446,8 @@ Agustín confirmó que Roca fabrica: cinta plana, en artesa, con tacos/chevron, 
 Crítica de ROCA SOFT (buzon/para-frankia.md 2026-12-11 01:00) aplicada: sin noria de cadena, curvas de rodillos, desvíos de monorriel ni pesaje en fichas nuevas; cangilones plásticos "proveemos"; rodillos orientado a perfiles/vigas/caños; plana orientada a piezas y cajas; FAQ de entrega variada; wa.me con 9 (5491139016625). Renders 3D procedurales (`tools/ronda-20261210-cintas/modelos_transportadores.py`, render en ~/renders/out-transp, GPU #45/#46): sinfín y noria en corte, artesa en corte con estación trío, rodillos pesados + por gravedad.
 Publicadas: 27017 plana, 27018 artesa, 27019 chevron, 27020 rodillos, 27021 noria, 27022 monorriel, 26871 sinfín (slug sinfin-transportador). Hub 26546: lista de tipos con enlaces a las 7 + sección "Otros transportadores"; respaldo `backups-roca/transp-20261210/hub_26546_antes*.html`. Revertir: fichas a draft y restaurar el html del hub.
 Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA global (mu-plugin roca-cta.php) y en los ~30 botones viejos?
+
+## 2026-12-11 — WhatsApp con el 9 en todo el sitio
+- Agustín aprobó corregir el número. `wa.me/541139016625` → `wa.me/5491139016625` en: mu-plugin `roca-cta.php` (CTA global de fichas y categorías), 51 posts/páginas/productos (sin tocar revisiones), 2 descripciones de categoría y el teléfono de Joinchat (`+5491139016625`).
+- Respaldo y script: `/www/rocaingenieria.com.ar/backups-roca/wa9-20261211/` (`backup.json` con el contenido anterior, `roca-cta.php.antes`, `wa9.php`). Caché de WP Rocket vaciada. Verificado en vivo: solo aparece el número con 9.
+- "Cinta con pesaje continuo" queda en el hub 26546: Agustín confirmó que Roca la hace.

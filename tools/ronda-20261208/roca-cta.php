@@ -6,7 +6,7 @@
 if ( ! defined( 'ABSPATH' ) ) exit;
 
 function roca_cta_html( $que, $url ) {
-	$tel  = '541139016625';
+	$tel  = '5491139016625';
 	$txt  = rawurlencode( "Hola, Roca Ingeniería. Quiero cotizar: $que ($url)" );
 	return '<div class="roca-cta" style="display:flex;flex-wrap:wrap;gap:10px;margin:18px 0">'
 		. '<a href="https://wa.me/' . $tel . '?text=' . $txt . '" target="_blank" rel="noopener" style="background:#25D366;color:#fff;padding:12px 20px;border-radius:6px;font-weight:700;text-decoration:none">Cotizar por WhatsApp</a>'
