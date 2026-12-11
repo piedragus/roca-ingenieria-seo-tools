@@ -569,21 +569,35 @@ def monorriel():
 
 # ------------------------------------------------------------------ balanza de cinta (pesaje continuo)
 def balanza_cinta():
-    """tramo de cinta con dos rodillos instrumentados sobre celdas de carga, encoder, cajas y tablero"""
+    """cinta con estacion de pesaje: dos rodillos instrumentados pasantes sobre celdas de carga,
+    encoder en el eje del rodillo, cajas de electronica y tablero; banda cerrada en tambores"""
     reset()
-    L, W, H = 3.0, 0.8, 1.0
+    L, W, H = 4.2, 0.8, 1.0
     half = W / 2 + 0.08
+    x0, x1 = -L / 2, L / 2
+    zr = H + 0.04; r = 0.04; R = 0.12
+    zc = zr + r - R
     for sy in (-1, 1):
-        box("BASTIDOR ESTRUCTURA LARGUERO", (0, sy * half, H - 0.06), (L, 0.06, 0.16))
-    legs_frame("BAL", [-L / 2 + 0.2, L / 2 - 0.2], half, H - 0.14)
-    zr = H + 0.04; r = 0.04
-    # rodillos libres comunes
-    for x in (-1.3, -0.7, 0.7, 1.3):
+        box("BASTIDOR ESTRUCTURA LARGUERO", (0, sy * half, H - 0.06), (L + 0.1, 0.06, 0.16))
+    legs_frame("BAL", [x0 + 0.3, 0.0, x1 - 0.3], half, H - 0.14)
+    # tambores cabeza y cola + motorreductor
+    for x in (x0, x1):
+        cyl("TAMBOR CANO", (x, -W / 2 - 0.02, zc), (x, W / 2 + 0.02, zc), R)
+        cyl("TAMBOR EJE", (x, -half - 0.05, zc), (x, half + 0.05, zc), 0.025)
+        for sy in (-1, 1):
+            box("SOPORTE TAMBOR ESTRUCTURA", (x, sy * half, zc - 0.08), (0.12, 0.06, 0.2))
+    motor("BAL", (x1, half + 0.25, zc), "Y", L=0.45, r=0.11)
+    belt_loop("CORREA BANDA", x0, x1, zc, R, W)
+    # rodillos de carga comunes y de aproximacion
+    for x in (-1.6, -1.0, -0.55, 0.55, 1.0, 1.6):
         box("ESTACION SOPORTE ESTRUCTURA", (x, 0, zr - 0.07), (0.05, 2 * half, 0.04))
         cyl("RODILLO CARGA CANO", (x, -W / 2 - 0.02, zr), (x, W / 2 + 0.02, zr), r)
-    # dos rodillos instrumentados pasantes, sobre kits con celdas de carga
-    for x in (-0.3, 0.3):
-        cyl("RODILLO INSTRUMENTADO EJE", (x, -half - 0.09, zr), (x, half + 0.09, zr), 0.012)
+    # rodillos de retorno
+    for x in (-1.3, 0.0, 1.3):
+        cyl("RODILLO RETORNO CANO", (x, -W / 2 - 0.02, zc - R - 0.045), (x, W / 2 + 0.02, zc - R - 0.045), 0.035)
+    # dos rodillos instrumentados pasantes sobre kits con celdas de carga
+    for x in (-0.2, 0.2):
+        cyl("RODILLO INSTRUMENTADO EJE", (x, -half - 0.12, zr), (x, half + 0.09, zr), 0.012)
         cyl("RODILLO INSTRUMENTADO CANO", (x, -W / 2 - 0.02, zr), (x, W / 2 + 0.02, zr), r)
         for sy in (-1, 1):
             yk = sy * (half + 0.06)
@@ -593,23 +607,21 @@ def balanza_cinta():
             for dx in (-0.075, 0.075):
                 box("CELDA DE CARGA TAPA", (x + dx, yk, zr - 0.075), (0.035, 0.03, 0.055))
             box("KIT SOPORTE ANGULAR ESTRUCTURA", (x, yk, zr - 0.11), (0.22, 0.06, 0.012))
-        # encoder del lado -Y y cajas de electronica
-        box("GABINETE ENCODER", (x, -(half + 0.13), zr), (0.09, 0.07, 0.09))
+        # encoder acoplado al eje, del lado -Y, con su protector abierto para que se vea
+        cyl("ENCODER TAPA", (x, -(half + 0.12), zr), (x, -(half + 0.17), zr), 0.035)
+        box("GABINETE ENCODER CHAPA", (x, -(half + 0.145), zr - 0.06), (0.1, 0.07, 0.01))
         box("CAJA UNION GABINETE", (x, -(half + 0.075), zr - 0.28), (0.16, 0.08, 0.12))
     box("SOPORTE CAJAS ESTRUCTURA", (0.0, -(half + 0.03), zr - 0.38), (0.9, 0.01, 0.4))
     box("CAJA ACONDICIONAMIENTO GABINETE", (0.0, -(half + 0.08), zr - 0.48), (0.26, 0.09, 0.15))
-    # banda y material
-    box("CORREA BANDA CARGA", (0, 0, zr + r + 0.006), (L, W, 0.012))
-    box("CORREA BANDA RETORNO", (0, 0, H - 0.22), (L, W, 0.012))
-    heap("GRANEL ARENA", -L / 2 + 0.05, L / 2 - 0.05, W * 0.7, 0.09, zr + r + 0.012, rough=0.3)
-    # tablero con pantalla tactil y botonera, al costado
-    xt, yt = 0.9, -(half + 0.9)
+    # material a granel: cordon con seccion en monticulo
+    heap("GRANEL ARENA", x0 + 0.25, x1 - 0.2, W * 0.62, 0.16, zr + r + 0.012, rough=0.45)
+    # tablero con pantalla tactil y botonera
+    xt, yt = 1.1, -(half + 0.95)
     box("TABLERO PIE ESTRUCTURA", (xt, yt, 0.55), (0.08, 0.08, 1.1))
     box("TABLERO GABINETE", (xt, yt, 1.35), (0.6, 0.22, 0.75))
     box("PANTALLA TACTIL", (xt - 0.05, yt - 0.112, 1.45), (0.32, 0.006, 0.22))
     for dx in (0.17, 0.24):
         cyl("BOTON TAPA", (xt + dx, yt - 0.11, 1.3), (xt + dx, yt - 0.14, 1.3), 0.018)
-    # cables tablero -> caja acondicionamiento
     decal((xt - 0.05, yt - 0.113, 1.64), 0.26)
     export("balanza_cinta")
 
